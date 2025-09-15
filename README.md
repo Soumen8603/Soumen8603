@@ -98,10 +98,11 @@ I'm an aspiring Software Engineer from Kolkata, India, with a strong passion for
 
 ---
 
-## 🤝 **Let's Connect**
-[![LinkedIn](https://www.linkedin.com/in/soumen-pal-09ba96264/)]
-[![Portfolio](https://soumen8603.github.io/Portfolio/)]
-[![Email](https://img.shields.io/badge/Email-work.soumen23@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:[work.soumen23@gmail.com].
+### 🔗 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soumen-pal-09ba96264/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1DA1F2?style=for-the-badge&logo=About.me&logoColor=white)](https://soumen8603.github.io/Portfolio/)
+[![Email](https://img.shields.io/badge/Email-work.soumen23@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.soumen23@gmail.com)
 
 ---
 
